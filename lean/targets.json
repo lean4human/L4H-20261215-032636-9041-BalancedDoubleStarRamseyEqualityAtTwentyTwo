@@ -15,9 +15,9 @@
       "state": "preparing",
       "target_digest": "8e54b347219acc31c7ab575f438976bc3d1b4537cda4833e58cbbf1994c54e61",
       "source": {
-        "revision": "62ab551754f735c109bf51fedbdfba5522b3bfab",
+        "revision": "bde94ccf51ac6386e53bf8351ddb03c3e796a678",
         "path": "README.md",
-        "sha256": "16c8c93cd75296d379f60ddd4293040a5d4644bfb8864c31b3e1850249d5daf9",
+        "sha256": "1f7dc1eddbcfd8765ee99d43ed881046e793251f4c2c412ec133ee178b49ee16",
         "authors": [
           "Amir Khamseh",
           "Mohammad Hassan Safareh"
@@ -32,7 +32,7 @@
           "value": "Determine whether the order of the balanced double star with twenty-two leaves per centre already forces a colour-avoiding copy in every three-colouring."
         },
         "zh": {
-          "statement": "是否有 $R_2^3(D(22,22))=46$？等价地，完全图 $K_{46}$ 的任意三色边染色是否都含有一个 $D(22,22)$ 副本，其树边至少避开一种颜色？请证明该命题或给出反例。",
+          "statement": "是否有 $R_2^3(D(22,22))=46$？等价地，完全图 $K_{46}$ 的任意三色边染色是否都含有一个 $D(22,22)$ 副本，其所有树边共同避开至少一种颜色？请证明该命题或给出反例。",
           "title": "每个中心有二十二片叶的平衡双星是否达到拉姆齐数下界",
           "value": "判定每个中心有二十二片叶的平衡双星是否已经能在同阶完全图的每种三色边染色中找到避色副本。"
         }
