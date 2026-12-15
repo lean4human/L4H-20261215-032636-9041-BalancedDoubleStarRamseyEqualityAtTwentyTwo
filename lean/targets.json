@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-032636-9041-BalancedDoubleStarRamseyEqualityAtTwentyTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8e54b347219acc31c7ab575f438976bc3d1b4537cda4833e58cbbf1994c54e61",
+      "source": {
+        "revision": "62ab551754f735c109bf51fedbdfba5522b3bfab",
+        "path": "README.md",
+        "sha256": "16c8c93cd75296d379f60ddd4293040a5d4644bfb8864c31b3e1850249d5daf9",
+        "authors": [
+          "Amir Khamseh",
+          "Mohammad Hassan Safareh"
+        ],
+        "locator": "Page seven, section nine, second sentence of Problem Nine dot One, the case of twenty-two leaves at each centre",
+        "prior_credit": "Khamseh and Safareh ask for this case in the original preprint. Their vertex-count bound reduces equality to forcing a copy at the order of the tree. A subsequent Trureturing formalization supplies a counterexample using its spanning-order blow-up theorem.\nKhamseh 与 Safareh 在原预印本中提出这一情形。由原文的顶点数下界，取等当且仅当树阶完全图的每种三色边染色都含有避色副本。Trureturing 后续形式化的树阶膨胀定理给出了反例。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Does $R_2^3(D(22,22))=46$ hold? Equivalently, does every edge colouring of $K_{46}$ with three available colours contain a copy of $D(22,22)$ whose edges omit at least one colour? Prove the assertion or give a counterexample.",
+          "title": "Ramsey equality for the balanced double star with twenty-two leaves per centre",
+          "value": "Determine whether the order of the balanced double star with twenty-two leaves per centre already forces a colour-avoiding copy in every three-colouring."
+        },
+        "zh": {
+          "statement": "是否有 $R_2^3(D(22,22))=46$？等价地，完全图 $K_{46}$ 的任意三色边染色是否都含有一个 $D(22,22)$ 副本，其树边至少避开一种颜色？请证明该命题或给出反例。",
+          "title": "每个中心有二十二片叶的平衡双星是否达到拉姆齐数下界",
+          "value": "判定每个中心有二十二片叶的平衡双星是否已经能在同阶完全图的每种三色边染色中找到避色副本。"
+        }
+      }
+    }
+  }
 }
